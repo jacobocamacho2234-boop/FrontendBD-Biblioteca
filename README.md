@@ -1,6 +1,8 @@
-# Proyecto_POE_Java
-Integrantes: Leon Gamez Fernando / Camacho Guerra Jacobo / Garcia Rosales Karen Nicol   
-Descripcion General De Nuestro Proyecto:
-Este proyecto es un sistema automático que facilita la administración de una biblioteca (préstamos, devoluciones y control de libros). Funciona de manera que hace el trabajo repetitivo por ti: 
-Todo se actualiza solo: Cuando alguien pide o devuelve un libro, el sistema ajusta el inventario al instante y envía los avisos necesarios sin que tengas que hacerlo a mano.
-​Cero enredos: Mantiene la información siempre correcta trabajando de forma invisible en segundo plano, evitando errores o datos perdidos.
+#POE_Java_Project
+Team Members: Fernando León Gámez / Jacobo Camacho Guerra / Karen Nicol García Rosales
+General Description of Our Project:
+This project is an automated system that simplifies library management (loans, returns, and book inventory control). It works by doing repetitive tasks for you:
+
+Everything updates automatically: When someone borrows or returns a book, the system instantly adjusts the inventory and sends the necessary notifications without you having to do it manually.
+
+Zero hassles: It keeps the information always accurate by working invisibly in the background, preventing errors or lost data.
